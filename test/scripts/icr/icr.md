@@ -1,0 +1,1 @@
+Use apryse server sdk, load icr_kr_test.pdf from the root directory to perform ICR. The language is Korean and you can put output in console log. 
